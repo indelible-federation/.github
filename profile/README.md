@@ -12,7 +12,7 @@ We built the same thing for Bitcoin. Then we grew trees on top of it.
 
 Seven SPV bridges across two continents. Connected to BSV full nodes and Teranode's gossip network. 98% novel tx relay rate. 422 tests passing. Apps tap in via REST API — no full node required.
 
-**The First Tree** — [indelible](https://github.com/indelible-federation/indelible)
+**The First Tree** — [indelible](https://github.com/indelible-federation/indelible-docs)
 
 Permanent encrypted memory for AI. Conversations, files, and projects stored on the BSV blockchain with AES-256-GCM encryption. Private key never leaves your machine. Zero-knowledge architecture — we can't read your data. Nobody can.
 
